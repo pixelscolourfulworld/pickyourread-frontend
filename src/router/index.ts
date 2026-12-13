@@ -1,5 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import App from '@/App.vue'
+import TableView from '@/views/TableView.vue'
+import NewBookForm from '@/components/NewBookForm.vue'
+import FormView from '@/views/FormView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -7,7 +9,12 @@ const router = createRouter({
     {
       path: '/',
       name: 'home',
-      component: App,
+      component: TableView,
+    },
+    {
+      path: '/new',
+      name: 'form',
+      component: FormView,
     },
   ],
 })

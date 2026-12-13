@@ -17,7 +17,7 @@ export function getBooks(): Promise<Book[]> {
   headers.set('X-Custom-Header', 'CustomValue')
 
   const request: RequestInfo = new Request(
-    import.meta.env.VITE_API_BASE + '/dev/api/pickyourread/test',
+    import.meta.env.VITE_API_BASE + '/dev/api/openlib/booksearch/?test=editions',
     {
       method: 'GET',
       headers: headers,
